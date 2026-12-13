@@ -1,6 +1,6 @@
 {
   "name": "poi-plugin-kantai3d",
-  "version": "4.0.0",
+  "version": "5.0.0",
   "description": "A poi plugin to add 3D effects and jiggle physics to your secretaries.",
   "main": "index.es",
   "scripts": {
