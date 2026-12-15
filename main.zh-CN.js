@@ -1,7 +1,7 @@
 var version = '5.0';
 var error_text = ' - 发生错误。 Kantai3D 目前不可用。 请等待开发者更新插件。';
-var setting_text1 = '120 FPS\n\nKantai3D V' + version + '\n\n使用额外深度图';
-var setting_text2 = '额外深度图由深度学习生成，\n可以支持未有手绘深度图的立绘。\n但立体效果品质普遍较粗糙。\n\n变更会在下次返回母港时生效。';
+var setting_text1 = '120 FPS\n\nKantai3D V' + version + '\n\n当前立绘 3D';
+var setting_text2 = '开关当前立绘（ID: {{cgId}}）的\n3D 效果。\n关闭后仅对此立绘停用 3D。\n\n变更会立即生效。';
 
 window.__k3dConfig = {
     platform: 'poi',

@@ -1,7 +1,7 @@
 var version = '5.0';
 var error_text = ' - エラーが発生します。 Kantai3D は現在利用できません。 開発者がプラグインを更新するまでお待ちください。';
-var setting_text1 = '120 FPS\n\nKantai3D V' + version + '\n\n追加の深度マップ';
-var setting_text2 = '追加の深度マップはAIによって生成され、\nカスタム手描き深度マップなしでCGに\nよって使用されます。3D効果の品質は、\n比較すると粗くなります。\n\n変更は、次回母港に戻ったときに有効に\nなります。';
+var setting_text1 = '120 FPS\n\nKantai3D V' + version + '\n\nこの立ち絵3D';
+var setting_text2 = '最新の立ち絵（ID: {{cgId}}）の\n3D効果を切り替えます。\nオフにするとこの立ち絵のみ\n3Dを無効化します。\n\n変更はすぐに反映されます。';
 
 window.__k3dConfig = {
     platform: 'poi',
