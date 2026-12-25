@@ -15,7 +15,7 @@ xhr.open("GET", window.location.protocol + '//' + window.location.hostname + '/k
 xhr.onreadystatechange = () => {
     if (xhr.readyState === XMLHttpRequest.DONE && xhr.status === 200) {
         var result = xhr.responseText;
-        fetch("https://cdn.jsdelivr.net/gh/laplamgor/kantai3d-depth-maps@2445e319ffe1b91f3480aef6c8bd9657fc8e4552/metadata2.md")
+        fetch("https://cdn.jsdelivr.net/gh/laplamgor/kantai3d-depth-maps@master/metadata2.md")
             .then(function (response) {
                 if (!response.ok) throw new Error('HTTP ' + response.status);
                 return response.text();
